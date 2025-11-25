@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    display: flex;
+    justify-content: space-between; /* Mueve los items a la derecha */
+    background: rgba(128, 128, 128, 0.352);
+    padding: 20px;      /* Centra verticalmente (opcional) */
+}
+.logo{
+    width: 300px;
+}
+.right-menu{
+    display: flex;
+    align-items: center;
+}
+.header a {
+    text-decoration: none;
+    color: rgb(122, 122, 122);
+    font-size: 35px;
+    padding: 20px;
+}
+.container-daddy{
+    display: flex;
+}
+
+.lang a{
+    font-size:35px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background: rgb(110, 109, 109);
+
+}
